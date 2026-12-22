@@ -25,10 +25,3 @@ eventhub/
 ├── screenshots/
 ├── requirements.txt
 └── README.md
-#How to run:
-1. Clone the repo
-git clone https://github.com/awasthi7/eventhub.git
-cd eventhub
-2. Create and activaet a virtual environment
-python3 -m venv venv
-source venv/bin/activate
