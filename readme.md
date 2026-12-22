@@ -242,10 +242,10 @@ In a high-concurrency production deployment, both `create()` and `cancel()` woul
 ## Postman Verification
 
 ### 1. Successful Reservation (`201 Created`)
-![Successful Reservation](reservation_created.png)
+![Successful Reservation](created.png)
 
 ### 2. Overbooking Failure (`400 Bad Request`)
-![Overbooking Error](overbooking_error.png)
+![Overbooking Error](overbooking.png)
 
 ### 3. Successful Cancellation (`200 OK`)
-![Successful Cancellation](reservation_cancelled.png)
+![Successful Cancellation](cancellation.png)
