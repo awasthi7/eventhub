@@ -43,7 +43,7 @@ eventhub/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/awasthi7/](https://github.com/awasthi7/)<your-repo-name>.git
+   git clone [https://github.com/awasthi7/](https://github.com/awasthi7/eventhub.git
    cd eventhub
    ```
 
